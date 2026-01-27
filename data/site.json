@@ -1,0 +1,42 @@
+{
+  "theme": "light",
+  "name": "BEN BISCHOFF",
+  "subtitleLine1": "Business @ CMU Tepper",
+  "subtitleLine2": "Aspiring Entrepreneur & Designer",
+  "quote": {
+    "text": "\"Be the designer of your world, not merely the consumer of it.\"",
+    "author": "— James Clear"
+  },
+  "links": {
+    "github": "https://github.com/Git083104",
+    "linkedin": "https://www.linkedin.com/in/bisch04/",
+    "email": "bbischof@andrew.cmu.edu",
+    "calendar": ""
+  },
+  "about": {
+    "paragraphs": [
+      "Hello, my name is Ben Bischoff, and I am a Business Administration student at Carnegie Mellon’s Tepper School of Business with a minor in Human-Computer Interaction, where I explore how thoughtful design and rigorous analysis can shape better products and companies.",
+      "I’ve designed pitch decks, product mockups, and brand assets as a Graphic Design Intern at Connyct, partnering closely with founders on visual strategy and storytelling. On campus, I lead the Carnegie Mellon Business Association’s entrepreneurship program, where I run an 8-week curriculum, host founder talks, and help students pressure-test their ideas.",
+      "Previously, I’ve managed real budgets as Projects Treasurer for my residence hall council and built financial models and market analyses in programs like Schoolyard Ventures and the Goldman Sachs Possibilities Summit. Across everything I do, I’m excited by early-stage problems, translating complexity into clear narratives, and using tools like Excel, Python, and design software to make insights and opportunities tangible. I am currently building my startup and would like to connect with others who are passionate about the startup space as well as people who think outside the box."
+    ],
+    "profileImagePath": "/profile.jpg"
+  },
+  "resume": {
+    "pdfPath": "/Ben Resume (3).pdf"
+  },
+  "projects": [],
+  "books": [],
+  "contact": {
+    "blurb": "Reach out any time—happy to chat about startups, product, design, and building.",
+    "schoolEmail": "bbischof@andrew.cmu.edu",
+    "personalEmail": "4ben1338@gmail.com",
+    "phone": "412-721-0310",
+    "linkedinUrl": "https://www.linkedin.com/in/bisch04/"
+  },
+  "footer": {
+    "year": 2026,
+    "line": "Built with Next.js • Editable admin mode"
+  }
+}
+
+

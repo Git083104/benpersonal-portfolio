@@ -1,24 +1,36 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+Personal site (Montague-style layout) built with **Next.js (React)**.
+
+## Owner editing
+
+- Click **Edit** in the left sidebar.
+- Sign in with the credentials you set via environment variables (see `env.example`).
+- Update sections, then **Save**.
+
+### Important (Vercel deployments)
+
+- **Do not rely on writing `data/site.json` in production** — Vercel’s filesystem is not persistent.
+- This project supports:
+  - **Persistent content** via **KV/Redis** (`KV_REST_API_URL`, `KV_REST_API_TOKEN`)
+  - **Uploads** (resume/images) via **Vercel Blob** (`BLOB_READ_WRITE_TOKEN`)
 
 ## Getting Started
 
 First, run the development server:
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Env setup
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Copy `env.example` into your local env setup and fill in values (how you do this depends on your shell / tooling). For Vercel, set the same keys in **Project → Settings → Environment Variables**.
+
+### Content
+
+Default content lives in `data/site.json`.
 
 ## Learn More
 
